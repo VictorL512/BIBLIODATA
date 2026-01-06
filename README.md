@@ -2,6 +2,8 @@
 
 **Base de Datos:** `biblioteca`
 
+**Aumno:** `Lima Cordova Victor Francisco`
+
 ## 1. Descripción del Dominio
 BIBLIODATA es un sistema relacional robusto diseñado para la gestión de información de una biblioteca. Este modelo normalizado maneja relaciones muchos a muchos entre libros, autores y categorías. Administra el inventario de ejemplares físicos, el control de usuarios, y el ciclo de vida de los préstamos con sus respectivas fechas de salida, entrega programada y entrega real, incluyendo un sistema de multas por retrasos.
 
@@ -21,4 +23,5 @@ El sistema se basa en 10 tablas interconectadas:
 ## 3. Instalación
 1. Ejecutar `database/schema.sql` para crear la estructura.
 2. Ejecutar `database/data.sql` para cargar los datos de prueba.
+
 3. Consultar `docs/20_consultas.md` para ver el análisis de consultas.
